@@ -1,0 +1,73 @@
+body{
+    background-color: rgb(6, 8, 45);
+    font-family: sans-serif;
+    min-height: 100vh;
+    
+}
+.card{
+    position: fixed;
+    margin: auto;
+    padding: 1rem;
+    padding-bottom: 3rem;
+    inset: 0;
+    max-width: 302px;
+    width: 100%;
+    height: 470px;
+    
+    box-shadow: 0px 10px 20px 0px rgba(0, 0, 0, 0.3);
+    border-radius: 16px;
+    background-color:rgb(14, 14, 87);
+}
+img{
+    width: 100%;
+    border-radius: 10px;
+
+}
+h2{
+    color: white;
+}
+p{
+    color: rgb(81, 81, 159);
+}
+span img{
+    margin: 5px;
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 100%;
+    vertical-align: middle;
+    border: 1px solid white;
+    
+}
+.bottom{
+    color: white    ;
+}
+em{
+    color: rgb(127, 129, 255);
+}
+hr{
+    border: 0.5px solid rgb(24, 44, 111);
+}
+.time{
+    color: rgb(138, 126, 187);
+    margin-left: 10px;
+}
+.eth{
+    color: #0693f2;
+
+}
+.et{
+     width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 100%;
+    vertical-align: middle;
+   
+   
+}
+.samay{
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 100%;
+    vertical-align: middle;
+   
+    margin-left: 80px;
+}

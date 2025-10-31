@@ -1,0 +1,13 @@
+.box{
+    text-align: center;
+    font-size: 20px;
+    width: 100px;
+    height: 100px;
+    background-color: rgb(127, 255, 212);
+    opacity: 0.5;
+
+    /* transform: scale(3); */
+    /* transform-origin: 0 0; */
+    /* transform: rotate(45deg); */
+    transform: translatex(100px);
+}

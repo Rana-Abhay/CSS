@@ -1,0 +1,41 @@
+.html{
+    color: red;
+}
+.css{
+    color: rgb(5, 5, 247);
+}
+.js{
+    color: rgba(250, 250, 4, 0.611);
+}
+.react{
+    color: skyblue;
+}
+.tailwind{
+    color: lightskyblue;
+}
+.git{
+    color: aqua;
+}
+h1{
+    color: blueviolet;
+}
+li{
+    font-weight: 700;
+}
+h1:hover{
+    color: aqua;
+    background-color: rgb(232, 235, 229);
+}
+p:hover{
+    color: brown;
+}
+h3:hover{
+    color: darkorange;
+}
+ul p{
+    background-color: rgb(227, 128, 178);
+}
+ul p  :hover{
+    color: rgb(255, 0, 0);
+
+}

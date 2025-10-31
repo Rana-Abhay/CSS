@@ -1,0 +1,15 @@
+body{
+    margin: 0;
+    background-color: aqua;
+}
+.box{
+    background-color: chartreuse;
+    width: 50%;
+    padding: 10%;
+}
+section{
+    background-color: rgb(221, 138, 21);
+    width: 400px;
+    box-sizing: border-box;
+    padding: 10%;
+}

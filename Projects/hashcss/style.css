@@ -1,0 +1,30 @@
+body{
+    margin: 0;
+    font-family: cursive;
+  
+}
+
+.hasgtag-header{
+    background-color: #065FD4;
+   padding: 4rem;
+    color: rgb(115, 19, 233);
+    background-image:url(/background.jpg);
+}
+h1{
+    margin: 0;
+    margin-bottom: 1rem;
+    font-size: 4rem;
+}
+.hasgtag-header span{
+    font-size: 2rem;
+}
+.hasgtag-header img{
+    width: 5rem;
+    height: 5rem;
+    border: 5px solid white;
+    border-radius: 100%;
+    vertical-align: middle;
+}
+img + img{
+    margin-left: -1rem;
+}
